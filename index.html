@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITTailored | IT Support When You Need It</title>
+  <meta name="description" content="ITTailored sets up Microsoft 365, email, devices and security for small businesses, then hands you the keys. IT support when you need it, not another monthly bill. Billed hourly, no contracts.">
+  <style>
+    :root {
+      --navy: #12263f;
+      --navy-2: #1c3a5e;
+      --accent: #1f8a70;
+      --accent-dark: #176b57;
+      --ink: #1d2430;
+      --muted: #5b6676;
+      --line: #e3e7ed;
+      --bg-soft: #f5f7fa;
+      --radius: 10px;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 17px;
+      background: #fff;
+    }
+    a { color: var(--accent); }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(6px);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .logo { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.5px; color: var(--navy); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav ul { list-style: none; display: flex; gap: 28px; }
+    .nav ul a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
+    .nav ul a:hover { color: var(--accent); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: #fff;
+      padding: 96px 0 88px;
+    }
+    .hero h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.15; letter-spacing: -1px; max-width: 760px; }
+    .hero p { margin-top: 20px; font-size: 1.15rem; color: #d3dceb; max-width: 640px; }
+    .btns { margin-top: 36px; display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 13px 26px; border-radius: var(--radius);
+      font-weight: 600; text-decoration: none; font-size: 1rem;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-ghost { border: 1.5px solid rgba(255,255,255,0.5); color: #fff; }
+    .btn-ghost:hover { border-color: #fff; }
+
+    /* Sections */
+    section { padding: 84px 0; }
+    section.soft { background: var(--bg-soft); }
+    .eyebrow { text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.8rem; font-weight: 700; color: var(--accent); }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--navy); margin-top: 8px; letter-spacing: -0.5px; }
+    .lead { color: var(--muted); margin-top: 12px; max-width: 680px; }
+
+    .grid { display: grid; gap: 22px; margin-top: 44px; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .card {
+      background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 28px;
+    }
+    .card h3 { font-size: 1.1rem; color: var(--navy); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.97rem; }
+    .icon {
+      width: 44px; height: 44px; border-radius: 10px; background: #e6f4f0;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 16px;
+    }
+    .icon svg { width: 24px; height: 24px; stroke: var(--accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* Steps */
+    .steps { counter-reset: step; }
+    .step { position: relative; padding-top: 56px; }
+    .step::before {
+      counter-increment: step; content: counter(step);
+      position: absolute; top: 0; left: 0;
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--navy); color: #fff; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    /* Promise list */
+    .checks { list-style: none; margin-top: 8px; }
+    .checks li { padding-left: 32px; position: relative; margin: 14px 0; }
+    .checks li::before {
+      content: ""; position: absolute; left: 0; top: 4px;
+      width: 20px; height: 20px; border-radius: 50%; background: var(--accent);
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='black'/%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+              mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Ccircle cx='12' cy='12' r='12' fill='white'/%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' stroke='black' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/mask%3E%3C/defs%3E%3Crect width='24' height='24' fill='white' mask='url(%23m)'/%3E%3C/svg%3E") center/contain no-repeat;
+    }
+    .checks strong { color: var(--navy); }
+
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+
+    /* Contact */
+    .contact { background: var(--navy); color: #fff; text-align: center; }
+    .contact h2 { color: #fff; }
+    .contact .lead { color: #c9d3e3; margin-left: auto; margin-right: auto; }
+    .contact .btns { justify-content: center; }
+    .email-line { margin-top: 18px; color: #c9d3e3; font-size: 0.95rem; }
+    .email-line a { color: #fff; }
+
+    footer { padding: 28px 0; text-align: center; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .grid-3, .grid-2, .split { grid-template-columns: 1fr; }
+      .split { gap: 32px; }
+      .nav ul { display: none; }
+      .hero { padding: 72px 0 64px; }
+      section { padding: 64px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="logo">IT<span>Tailored</span></a>
+      <nav>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <div class="hero">
+      <div class="wrap">
+        <h1>IT support when you need it.<br>Not another monthly bill.</h1>
+        <p>We set up the technology your small business runs on and show you how to manage it. You own every account and subscription, and you pay only for the hours we work. No retainers, no contracts.</p>
+        <div class="btns">
+          <a href="#contact" class="btn btn-primary">Book a free consultation</a>
+          <a href="#how" class="btn btn-ghost">See how it works</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="wrap">
+        <div class="eyebrow">Services</div>
+        <h2>What we set up for you</h2>
+        <p class="lead">Each setup is tailored to how your business actually works. Nothing extra, nothing you'll be locked into.</p>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+            <h3>Microsoft 365 &amp; business email</h3>
+            <p>Professional email on your own domain, shared calendars, Teams, and OneDrive, set up and secured from day one.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Security basics</h3>
+            <p>Multi-factor authentication, email protection (SPF, DKIM, DMARC), and sensible policies that keep your accounts safe.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+            <h3>Computers &amp; devices</h3>
+            <p>New laptop setup, user accounts, printers, and getting everyone connected to the tools they need.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
+            <h3>Domains &amp; DNS</h3>
+            <p>Buying and connecting your domain, website and email records, and cleaning up setups that grew messy over time.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 15a4 4 0 004 4h10a4 4 0 000-8 6 6 0 00-11.6-1.8A4 4 0 003 15z"/><path d="M12 12v6M9 15l3 3 3-3"/></svg></div>
+            <h3>File storage &amp; backup</h3>
+            <p>Organized cloud storage, sharing that makes sense, and backups so a lost laptop isn't a lost business.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div>
+            <h3>Training &amp; handoff</h3>
+            <p>Plain-English walkthroughs and written notes so you can add users, reset passwords, and manage things yourself.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="soft">
+      <div class="wrap">
+        <div class="eyebrow">How it works</div>
+        <h2>Simple, transparent, and yours</h2>
+
+        <div class="grid grid-3 steps">
+          <div class="step">
+            <h3>Talk it through</h3>
+            <p class="lead" style="margin-top:6px">A free consultation to understand your business, what you have today, and what you need.</p>
+          </div>
+          <div class="step">
+            <h3>We set it up</h3>
+            <p class="lead" style="margin-top:6px">Accounts and subscriptions are created in your business's name and paid by you, so you always hold the keys.</p>
+          </div>
+          <div class="step">
+            <h3>You take the wheel</h3>
+            <p class="lead" style="margin-top:6px">We show you how to manage it and leave you documentation. Need help later? Call us and pay only for that visit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why / About -->
+    <section id="about">
+      <div class="wrap split">
+        <div>
+          <div class="eyebrow">Why ITTailored</div>
+          <h2>No contracts. No monthly bills.</h2>
+          <ul class="checks">
+            <li><strong>You own everything.</strong> Your accounts, your subscriptions, your data, in your name from the start.</li>
+            <li><strong>Support when you need it.</strong> Call us when something comes up. You pay for the hours worked, never a monthly fee to keep us on standby.</li>
+            <li><strong>You stay independent.</strong> The goal is a setup you can run yourself, not one that needs us forever.</li>
+            <li><strong>No markups.</strong> Software subscriptions are billed to you directly by Microsoft and other vendors, at their price.</li>
+            <li><strong>Plain English.</strong> Clear explanations and written notes, without the jargon.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="eyebrow">About</div>
+          <h2>Small-business IT, tailored to you.</h2>
+          <!-- Replace this paragraph with your company background, experience and certifications. -->
+          <p class="lead">We help small businesses get their technology set up properly without the ongoing monthly costs of a managed IT provider. Every business is different, so every setup is tailored to fit how you work.</p>
+          <p class="lead">Based in Texas, working with clients locally and remotely.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Let's talk about your IT</h2>
+        <p class="lead">Tell us a little about your business and what you need. The first consultation is free.</p>
+        <div class="btns">
+          <!-- Replace you@yourdomain.com with your real email address (two places below). -->
+          <a href="mailto:you@yourdomain.com?subject=IT%20consultation%20request" class="btn btn-primary">Email us</a>
+        </div>
+        <p class="email-line">or write to <a href="mailto:you@yourdomain.com">you@yourdomain.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; <span id="yr">2026</span> ITTailored. All rights reserved.</div>
+  </footer>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
